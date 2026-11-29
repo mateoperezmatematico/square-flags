@@ -220,6 +220,8 @@
   name: Melilla
 - code: es-pv
   name: Basque Country
+- code: es-rep
+  name: Spanish Republic  
 - code: et
   name: Ethiopia
 - code: et-aby
