@@ -164,10 +164,14 @@
   name: East Germany
 - code: de
   name: Germany
+- code: de-ba
+  name: Baden  
 - code: de-by
   name: Bavaria
 - code: de-empire
   name: German Empire
+- code: de-me
+  name: Mecklenburg  
 - code: "de-nw"
   name: North Rhine-Westphalia
 - code: "de-reich"
