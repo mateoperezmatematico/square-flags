@@ -170,14 +170,20 @@
   name: Bavaria
 - code: de-empire
   name: German Empire
+- code: de-hv
+  name: Hannover
 - code: de-me
   name: Mecklenburg  
 - code: "de-nw"
   name: North Rhine-Westphalia
+- code: "de-ol"
+  name: Oldenburg  
 - code: "de-reich"
   name: German Reich  
 - code: de-sx
-  name: Saxony  
+  name: Saxony
+- code: de-wt
+  name: Württenberg   
 - code: dj
   name: Djibouti
 - code: dk
