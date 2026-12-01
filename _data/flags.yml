@@ -281,7 +281,9 @@
 - code: fr-cp
   name: Clipperton Island
 - code: fr-free
-  name: Free France  
+  name: Free France
+- code: fr-old
+  name: France under Bourbon family  
 - code: ga
   name: Gabon
 - code: gb
