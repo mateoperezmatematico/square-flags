@@ -172,6 +172,8 @@
   name: Bavaria
 - code: de-empire
   name: German Empire
+- code: de-hre
+  name: Holy Roman Empire  
 - code: de-hv
   name: Hannover
 - code: de-me
